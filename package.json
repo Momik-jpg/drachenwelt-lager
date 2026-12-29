@@ -1,0 +1,82 @@
+{
+  "name": "drachenflug",
+  "version": "0.6.1",
+  "description": "Drachenflug: lädt, aktualisiert und startet das Unity-Spiel",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --publish never",
+    "release": "electron-builder --win --publish always"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/momik-jpg/drachenwelt.git"
+  },
+  "author": "Momik",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "bugs": {
+    "url": "https://github.com/momik-jpg/drachenwelt/issues"
+  },
+  "homepage": "https://github.com/momik-jpg/drachenwelt#readme",
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "dependencies": {
+    "electron-log": "^5.4.4",
+    "electron-updater": "^6.8.11",
+    "extract-zip": "^2.0.1"
+  },
+  "productName": "Drachenflug",
+  "private": true,
+  "build": {
+    "appId": "ch.momik.drachenflug",
+    "productName": "Drachenflug",
+    "copyright": "Momik",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "app/**",
+      "package.json",
+      "LICENSE.md",
+      "DRITTANBIETER.md"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png",
+      "artifactName": "Drachenflug-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Drachenflug",
+      "deleteAppDataOnUninstall": false,
+      "license": "LICENSE.md"
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "Momik-jpg",
+        "repo": "drachenwelt",
+        "releaseType": "draft"
+      }
+    ],
+    "electronLanguages": [
+      "de",
+      "en-US"
+    ]
+  },
+  "main": "app/main.js"
+}
