@@ -18,6 +18,7 @@ for (let i = 1; i <= plan.anzahl; i++) {
 fs.closeSync(datei); const gut = hash.digest('hex') === plan.sha256; bericht('Prüfsumme ' + (gut ? 'gut' : 'FALSCH')); if (!gut) process.exit(1);
 spawnSync('C:\\Windows\\System32\\tar.exe', ['-xf', zip, '-C', ort], { stdio: 'inherit' }); fs.rmSync(zip);
 const exe = fs.globSync(path.join(ort, '**/Drachenflug.exe'))[0]; bericht('entpackt ' + exe);
+if (fs.existsSync('pruefung/dazu')) { const dat = path.join(path.dirname(exe), 'Drachenflug_Data'); fs.cpSync('pruefung/dazu', dat, { recursive: true }); bericht('dazu gelegt: ' + fs.globSync('pruefung/dazu/**/*.*').length + ' Dateien, Burst ' + fs.existsSync(path.join(dat, 'Plugins', 'x86_64', 'lib_burst_generated.dll'))); }   // Satz aus mini.sh
 if (fs.existsSync('pruefung/Assembly-CSharp.dll')) {   // Messfassung der Skripte einsetzen
   const dat = path.join(path.dirname(exe), 'Drachenflug_Data'); fs.copyFileSync('pruefung/Assembly-CSharp.dll', path.join(dat, 'Managed', 'Assembly-CSharp.dll'));
   for (const f of ['pruef.bund', 'UnityEngine.AssetBundleModule.dll']) { const z = path.join(dat, 'Managed', f); if (fs.existsSync('pruefung/' + f) && (f === 'pruef.bund' || !fs.existsSync(z))) { const war = fs.existsSync(z); fs.copyFileSync('pruefung/' + f, z); bericht((war ? 'ersetzt ' : 'dazu ') + f + ' ' + fs.statSync(z).size); } }
