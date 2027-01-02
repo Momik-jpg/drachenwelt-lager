@@ -1,0 +1,17 @@
+06:45:58 Prüfsumme gut
+06:46:41 entpackt D:\a\_temp\spiel\Drachenflug.exe
+06:47:56 OK  App gebaut 
+06:47:59 OK  bietet das kleine Update an Neu: Spielversion 0.7.19, 4 MB. Du hast 0.7.18.
+06:48:01 Anzeige: Setze die neue Version zusammen: 0 %
+06:49:18 Anzeige: Das Spiel startet …
+06:49:18 OK  neue Version da 77 s
+06:49:18 OK  Ordner aufgeräumt 0.7.19,installiert.json
+06:49:18 Protokoll [2027-01-02 06:47:57.929] [info]  Checking for update
+06:49:18 Protokoll [2027-01-02 06:47:57.940] [error] Error: Error: ENOENT: no such file or directory, open 'D:\a\drachenwelt-lager\drachenwelt-lager\dist\win-unpacked\resources\app-update.yml'
+06:49:18 Protokoll [2027-01-02 06:47:57.940] [warn]  Update-Fehler Error: ENOENT: no such file or directory, open 'D:\a\drachenwelt-lager\drachenwelt-lager\dist\win-unpacked\resources\app-update.yml'
+06:49:18 Protokoll [2027-01-02 06:47:57.942] [warn]  Error: ENOENT: no such file or directory, open 'D:\a\drachenwelt-lager\drachenwelt-lager\dist\win-unpacked\resources\app-update.yml'
+06:49:18 Protokoll [2027-01-02 06:47:58.599] [info]  Unity-Version laut Stand 0.7.19 3 Teile
+06:49:18 Protokoll [2027-01-02 06:48:00.985] [info]  Unity-Version laut Stand 0.7.19 3 Teile
+06:49:18 Protokoll [2027-01-02 06:49:14.724] [info]  Teil-Update 0.7.18 0.7.19 668 Dateien 74 s
+06:49:18 OK  über das Teil-Update 
+06:50:19 OK  Spiel läuft C:\Users\runneradmin\AppData\Roaming\Drachenflug\unity\0.7.19\Drachenflug.exe
