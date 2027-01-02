@@ -1,0 +1,130 @@
+01:56:53 Prüfsumme gut
+01:57:33 entpackt D:\a\_temp\spiel\Drachenflug.exe
+01:57:42 belegt 412 privat 538 MB
+01:57:48 belegt 420 privat 538 MB
+01:57:54 belegt 420 privat 537 MB
+01:58:00 belegt 421 privat 538 MB
+01:58:06 belegt 421 privat 537 MB
+01:58:12 belegt 421 privat 538 MB
+01:58:18 belegt 421 privat 539 MB
+01:58:27 Taste  Bild auswahl
+01:58:28 Taste {ENTER} Bild 
+01:58:30 belegt 4753 privat 9940 MB
+01:58:37 belegt 3262 privat 15487 MB
+01:58:52 belegt 5484 privat 18032 MB
+02:00:14 belegt 2986 privat 21260 MB
+02:00:21 Taste  Bild spiel1
+02:00:33 belegt 2851 privat 19169 MB
+02:00:40 belegt 2931 privat 19193 MB
+02:00:47 belegt 3175 privat 19310 MB
+02:00:54 belegt 3239 privat 19332 MB
+02:01:05 Taste w Bild spiel2
+02:01:06 belegt 3263 privat 19338 MB
+02:01:12 belegt 3174 privat 18687 MB
+02:01:18 belegt 3073 privat 18692 MB
+02:01:24 Taste {ESC} Bild 
+02:01:25 belegt 3024 privat 18707 MB
+02:01:31 belegt 3352 privat 18836 MB
+02:01:36 Taste  Bild pause
+02:01:38 belegt 3610 privat 18895 MB
+02:01:46 Taste {ESC} Bild 
+02:01:47 belegt 4223 privat 19610 MB
+02:01:53 belegt 4444 privat 20353 MB
+02:01:58 belegt 3603 privat 19225 MB
+02:02:04 belegt 3440 privat 18809 MB
+02:02:10 belegt 3370 privat 18797 MB
+02:02:16 belegt 3300 privat 18759 MB
+02:02:22 belegt 3244 privat 18729 MB
+02:02:28 belegt 3155 privat 18727 MB
+02:02:34 Taste  Bild spiel3
+02:02:35 belegt 3082 privat 18724 MB
+02:02:41 belegt 2981 privat 18725 MB
+02:02:47 belegt 2888 privat 18725 MB
+02:02:53 belegt 2782 privat 18725 MB
+02:02:59 belegt 2691 privat 18725 MB
+02:03:05 belegt 2663 privat 18725 MB
+02:03:11 belegt 2595 privat 18724 MB
+02:03:17 belegt 2573 privat 18724 MB
+02:03:23 belegt 2499 privat 18724 MB
+02:03:29 belegt 2436 privat 18724 MB
+02:03:35 belegt 2373 privat 18724 MB
+02:03:41 belegt 2275 privat 18724 MB
+02:03:47 belegt 2237 privat 18724 MB
+02:03:53 belegt 2116 privat 18724 MB
+02:03:59 belegt 1993 privat 18724 MB
+02:04:05 belegt 1884 privat 18724 MB
+02:04:11 belegt 1788 privat 18724 MB
+02:04:18 belegt 1683 privat 18724 MB
+02:04:24 belegt 1590 privat 18724 MB
+02:04:30 belegt 1528 privat 18724 MB
+02:04:36 belegt 1466 privat 18724 MB
+02:04:36 Zeit um, beendet
+02:04:41 neu: Endcode null, 428 s, Speicher höchstens 7.3 GB, Ausnahmen 0, OK 0
+02:04:41 NEXUS Start: vorgelesen 8285 MB in 1.9 s
+02:04:41 NEXUS Start:  55.15 s  + 55146 ms  bis zur Kartenwahl und Klick
+02:04:41 NEXUS Start:  55.35 s  Bild stand 94 ms
+02:04:41 NEXUS Start:  55.46 s  Bild stand 91 ms
+02:04:41 NEXUS Start:  55.59 s  Bild stand 110 ms
+02:04:41 NEXUS Start:  55.74 s  Bild stand 100 ms
+02:04:41 NEXUS Start:  55.90 s  Bild stand 152 ms
+02:04:41 NEXUS Start:  56.04 s  Bild stand 130 ms
+02:04:41 NEXUS Start:  56.18 s  Bild stand 148 ms
+02:04:41 NEXUS Start:  56.26 s  Bild stand 81 ms
+02:04:41 NEXUS Start:  56.35 s  Bild stand 80 ms
+02:04:41 NEXUS Start:  56.50 s  Bild stand 81 ms
+02:04:41 NEXUS Start:  56.59 s  Bild stand 98 ms
+02:04:41 NEXUS Start:  56.74 s  Bild stand 80 ms
+02:04:41 NEXUS Start:  57.26 s  Bild stand 96 ms
+02:04:41 NEXUS Start:  57.40 s  Bild stand 92 ms
+02:04:41 NEXUS Start:  57.90 s  Bild stand 504 ms
+02:04:41 NEXUS Start:  58.02 s  Bild stand 119 ms
+02:04:41 NEXUS Start:  58.38 s  Bild stand 100 ms
+02:04:41 NEXUS Start:  59.01 s  +  3869 ms  Dateien gelesen
+02:04:41 NEXUS Start:  59.62 s  +   602 ms  Szene aufgestellt
+02:04:41 NEXUS Start:  60.12 s  +   509 ms  Bausteine
+02:04:41 NEXUS Start:  60.13 s  +     6 ms  Reich laden
+02:04:41 NEXUS Start:  60.22 s  +    91 ms  Adern
+02:04:41 NEXUS Start:  60.77 s  +   547 ms  Sammeln, Dörfer vorbereiten
+02:04:41 NEXUS Start:  61.30 s  +   533 ms  übrige Awake und Start davor
+02:04:41 NEXUS Start:  61.32 s  +    21 ms  Spielfigur
+02:04:41 NEXUS Start:  61.33 s  +     7 ms  Höhlen
+02:04:41 NEXUS Start:  61.47 s  +   141 ms  Orte
+02:04:41 NEXUS Start:  61.47 s  +     0 ms  Dörfer eintragen
+02:04:41 NEXUS Start:  61.47 s  +     1 ms  Brut
+02:04:41 NEXUS Start:  61.48 s  +    13 ms  Wilddrachen
+02:04:41 NEXUS Start:  61.77 s  +   286 ms  Wesen
+02:04:41 NEXUS Start:  61.77 s  +     1 ms  Dörfer umziehen
+02:04:41 NEXUS Start:  61.78 s  +     6 ms  Bestiarium, Aufgaben
+02:04:41 NEXUS Start:  61.79 s  +     9 ms  Leben
+02:04:41 NEXUS Start:  61.79 s  +     1 ms  Aufträge
+02:04:41 NEXUS Start:  61.83 s  +    47 ms  Händler
+02:04:41 NEXUS Start:  61.84 s  +     5 ms  Dörfer
+02:04:41 NEXUS Start:  61.84 s  +     2 ms  Horizont
+02:04:41 NEXUS Start:  61.85 s  +    10 ms    Ozean: Orte planen
+02:04:41 NEXUS Start:  61.94 s  +    87 ms    Ozean: Wellen und Ufer
+02:04:41 NEXUS Start:  61.94 s  +     3 ms    Ozean: Wasserstoff
+02:04:41 NEXUS Start:  61.98 s  +    38 ms    Ozean: Wassernetz
+02:04:41 NEXUS Start:  61.98 s  +     1 ms    Ozean: von unten
+02:04:41 NEXUS Start:  61.99 s  +    11 ms    Ozean: ferner Grund
+02:04:41 NEXUS Start:  61.99 s  +     0 ms    Ozean: Texturen
+02:04:41 NEXUS Start:  62.03 s  +    45 ms    Ozean: Schwebe, Blasen, Klang
+02:04:41 NEXUS Start:  62.09 s  +    59 ms    Ozean: Flora
+02:04:41 NEXUS Start:  62.14 s  +    47 ms    Ozean: Tiere
+02:04:41 NEXUS Start:  62.51 s  +   366 ms    Ozean: Orte bauen
+02:04:41 NEXUS Start:  62.51 s  +     0 ms  Ozean
+02:04:41 NEXUS Start:  64.28 s  +  1771 ms  Flüsse
+02:04:41 NEXUS Start:  64.34 s  +    58 ms  Lava
+02:04:41 NEXUS Start:  64.34 s  +     2 ms  Wesen ans Ufer
+02:04:41 NEXUS Start:  64.34 s  +     1 ms  Musik, Geschehen
+02:04:41 NEXUS Start:  64.39 s  +    50 ms  vor dem Wald
+02:04:41 NEXUS Start:  64.44 s  +    57 ms    Wald: einordnen
+02:04:41 NEXUS Start:  64.54 s  +    92 ms    Wald: Höhen
+02:04:41 NEXUS Start:  64.54 s  +     0 ms  Wald, 315738 Stück
+02:04:41 NEXUS Start:  64.55 s  Bild stand 5531 ms
+02:04:41 NEXUS Start:  64.55 s  +     8 ms  Karte da, seit dem Klick 9.4 s
+02:04:41 NEXUS Start: 122.98 s  Bild stand 58433 ms
+02:04:41 NEXUS Start: 123.23 s  + 58686 ms  erstes Bild und Roden
+02:04:41 NEXUS Start: 123.90 s  +   664 ms  Spielstand
+02:04:41 NEXUS Start: 143.17 s  Bild stand 20189 ms
+02:04:41 NEXUS Start: erste Minute 3 Bilder
+02:04:41 Renderer: Microsoft Basic Render Driver (ID=0x8c)

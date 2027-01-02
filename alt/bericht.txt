@@ -1,0 +1,135 @@
+01:56:38 Prüfsumme gut
+01:57:13 entpackt D:\a\_temp\spiel\Drachenflug.exe
+01:57:13 alter Spielstand eingesetzt
+01:57:23 belegt 415 privat 539 MB
+01:57:30 belegt 423 privat 539 MB
+01:57:36 belegt 426 privat 539 MB
+01:57:43 belegt 426 privat 540 MB
+01:57:50 belegt 426 privat 540 MB
+01:57:56 belegt 427 privat 540 MB
+01:58:03 Taste  Bild auswahl
+01:58:05 belegt 426 privat 540 MB
+01:58:11 Taste {ENTER} Bild 
+01:58:14 belegt 4989 privat 10185 MB
+01:58:20 belegt 4442 privat 14843 MB
+01:58:27 belegt 4526 privat 15465 MB
+01:58:48 belegt 6615 privat 17407 MB
+01:59:30 belegt 6759 privat 18728 MB
+01:59:49 Taste  Bild spiel1
+01:59:57 belegt 6593 privat 21362 MB
+02:00:04 belegt 6407 privat 21399 MB
+02:00:19 belegt 5212 privat 19488 MB
+02:00:26 belegt 4772 privat 19157 MB
+02:00:32 belegt 4953 privat 19264 MB
+02:00:38 Taste w Bild spiel2
+02:00:40 belegt 5061 privat 19403 MB
+02:00:46 belegt 4476 privat 18744 MB
+02:00:53 belegt 4511 privat 18760 MB
+02:00:59 belegt 4523 privat 18765 MB
+02:01:05 Taste {ESC} Bild 
+02:01:07 belegt 4581 privat 18766 MB
+02:01:18 belegt 5708 privat 19729 MB
+02:01:23 Taste  Bild pause
+02:01:24 belegt 6381 privat 20384 MB
+02:01:29 Taste {ESC} Bild 
+02:01:30 belegt 6351 privat 20477 MB
+02:01:37 belegt 4500 privat 18754 MB
+02:01:43 belegt 4398 privat 18691 MB
+02:01:50 belegt 4453 privat 18996 MB
+02:01:56 belegt 4683 privat 18986 MB
+02:02:03 belegt 4664 privat 18992 MB
+02:02:09 belegt 4670 privat 18994 MB
+02:02:16 Taste  Bild spiel3
+02:02:17 belegt 4600 privat 18995 MB
+02:02:24 belegt 4572 privat 18986 MB
+02:02:31 belegt 4544 privat 18968 MB
+02:02:39 belegt 4536 privat 18969 MB
+02:02:46 belegt 4479 privat 18958 MB
+02:02:52 belegt 4485 privat 18967 MB
+02:02:58 belegt 4480 privat 18970 MB
+02:03:06 belegt 4470 privat 18970 MB
+02:03:13 belegt 4448 privat 18971 MB
+02:03:20 belegt 4371 privat 18970 MB
+02:03:26 belegt 4276 privat 18967 MB
+02:03:33 belegt 4233 privat 18967 MB
+02:03:40 belegt 4195 privat 18967 MB
+02:03:47 belegt 4161 privat 18966 MB
+02:03:54 belegt 4067 privat 18963 MB
+02:04:01 belegt 4025 privat 18963 MB
+02:04:07 belegt 3883 privat 18963 MB
+02:04:14 belegt 3772 privat 18963 MB
+02:04:14 Zeit um, beendet
+02:04:19 alt: Endcode null, 425 s, Speicher höchstens 10.2 GB, Ausnahmen 0, OK 0
+02:04:19 NEXUS Start: vorgelesen 8285 MB in 2.3 s
+02:04:19 NEXUS Start:  57.03 s  + 57026 ms  bis zur Kartenwahl und Klick
+02:04:19 NEXUS Start:  57.13 s  Bild stand 81 ms
+02:04:19 NEXUS Start:  57.34 s  Bild stand 135 ms
+02:04:19 NEXUS Start:  57.58 s  Bild stand 136 ms
+02:04:19 NEXUS Start:  57.68 s  Bild stand 93 ms
+02:04:19 NEXUS Start:  57.92 s  Bild stand 144 ms
+02:04:19 NEXUS Start:  58.05 s  Bild stand 131 ms
+02:04:19 NEXUS Start:  58.19 s  Bild stand 144 ms
+02:04:19 NEXUS Start:  58.44 s  Bild stand 245 ms
+02:04:19 NEXUS Start:  58.57 s  Bild stand 127 ms
+02:04:19 NEXUS Start:  58.79 s  Bild stand 227 ms
+02:04:19 NEXUS Start:  58.94 s  Bild stand 147 ms
+02:04:19 NEXUS Start:  59.10 s  Bild stand 157 ms
+02:04:19 NEXUS Start:  59.19 s  Bild stand 93 ms
+02:04:19 NEXUS Start:  59.27 s  Bild stand 84 ms
+02:04:19 NEXUS Start:  59.42 s  Bild stand 90 ms
+02:04:19 NEXUS Start:  59.81 s  Bild stand 83 ms
+02:04:19 NEXUS Start:  60.00 s  Bild stand 82 ms
+02:04:19 NEXUS Start:  60.86 s  Bild stand 100 ms
+02:04:19 NEXUS Start:  61.09 s  Bild stand 173 ms
+02:04:19 NEXUS Start:  61.29 s  Bild stand 199 ms
+02:04:19 NEXUS Start:  61.43 s  Bild stand 92 ms
+02:04:19 NEXUS Start:  62.31 s  Bild stand 821 ms
+02:04:19 NEXUS Start:  62.47 s  +  5444 ms  Dateien gelesen
+02:04:19 NEXUS Start:  63.36 s  +   886 ms  Szene aufgestellt
+02:04:19 NEXUS Start:  64.42 s  +  1063 ms  Bausteine
+02:04:19 NEXUS Start:  64.47 s  +    49 ms  Reich laden
+02:04:19 NEXUS Start:  64.83 s  +   361 ms  Adern
+02:04:19 NEXUS Start:  66.82 s  +  1989 ms  Sammeln, Dörfer vorbereiten
+02:04:19 NEXUS Start:  68.13 s  +  1312 ms  übrige Awake und Start davor
+02:04:19 NEXUS Start:  68.37 s  +   244 ms  Spielfigur
+02:04:19 NEXUS Start:  68.43 s  +    57 ms  Höhlen
+02:04:19 NEXUS Start:  68.77 s  +   339 ms  Orte
+02:04:19 NEXUS Start:  68.77 s  +     0 ms  Dörfer eintragen
+02:04:19 NEXUS Start:  68.77 s  +     2 ms  Brut
+02:04:19 NEXUS Start:  68.79 s  +    18 ms  Wilddrachen
+02:04:19 NEXUS Start:  69.21 s  +   419 ms  Wesen
+02:04:19 NEXUS Start:  69.21 s  +     1 ms  Dörfer umziehen
+02:04:19 NEXUS Start:  69.26 s  +    48 ms  Bestiarium, Aufgaben
+02:04:19 NEXUS Start:  69.27 s  +    12 ms  Leben
+02:04:19 NEXUS Start:  69.27 s  +     3 ms  Aufträge
+02:04:19 NEXUS Start:  69.49 s  +   216 ms  Händler
+02:04:19 NEXUS Start:  69.53 s  +    40 ms  Dörfer
+02:04:19 NEXUS Start:  69.53 s  +     3 ms  Horizont
+02:04:19 NEXUS Start:  69.55 s  +    17 ms    Ozean: Orte planen
+02:04:19 NEXUS Start:  69.72 s  +   167 ms    Ozean: Wellen und Ufer
+02:04:19 NEXUS Start:  69.73 s  +    10 ms    Ozean: Wasserstoff
+02:04:19 NEXUS Start:  69.76 s  +    35 ms    Ozean: Wassernetz
+02:04:19 NEXUS Start:  69.77 s  +    10 ms    Ozean: von unten
+02:04:19 NEXUS Start:  69.82 s  +    50 ms    Ozean: ferner Grund
+02:04:19 NEXUS Start:  69.82 s  +     1 ms    Ozean: Texturen
+02:04:19 NEXUS Start:  69.88 s  +    56 ms    Ozean: Schwebe, Blasen, Klang
+02:04:19 NEXUS Start:  70.07 s  +   191 ms    Ozean: Flora
+02:04:19 NEXUS Start:  70.14 s  +    70 ms    Ozean: Tiere
+02:04:19 NEXUS Start:  70.81 s  +   668 ms    Ozean: Orte bauen
+02:04:19 NEXUS Start:  70.81 s  +     0 ms  Ozean
+02:04:19 NEXUS Start:  73.74 s  +  2937 ms  Flüsse
+02:04:19 NEXUS Start:  73.84 s  +    93 ms  Lava
+02:04:19 NEXUS Start:  73.84 s  +     2 ms  Wesen ans Ufer
+02:04:19 NEXUS Start:  73.84 s  +     2 ms  Musik, Geschehen
+02:04:19 NEXUS Start:  73.95 s  +   105 ms  vor dem Wald
+02:04:19 NEXUS Start:  74.03 s  +    87 ms    Wald: einordnen
+02:04:19 NEXUS Start:  74.17 s  +   137 ms    Wald: Höhen
+02:04:19 NEXUS Start:  74.17 s  +     0 ms  Wald, 315738 Stück
+02:04:19 NEXUS Start:  74.19 s  Bild stand 11724 ms
+02:04:19 NEXUS Start:  74.19 s  +    21 ms  Karte da, seit dem Klick 17.2 s
+02:04:19 NEXUS Start:  86.73 s  Bild stand 12538 ms
+02:04:19 NEXUS Start:  87.29 s  + 13100 ms  erstes Bild und Roden
+02:04:19 NEXUS Start:  87.65 s  +   355 ms  Spielstand
+02:04:19 NEXUS Start: 138.04 s  Bild stand 51307 ms
+02:04:19 NEXUS Start: erste Minute 3 Bilder
+02:04:19 Renderer: Microsoft Basic Render Driver (ID=0x8c)

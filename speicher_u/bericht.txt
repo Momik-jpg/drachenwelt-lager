@@ -1,0 +1,184 @@
+01:47:06 Prüfsumme gut
+01:47:49 entpackt D:\a\_temp\spiel\Drachenflug.exe
+01:48:03 belegt 3602 privat 14556 MB
+01:48:09 belegt 3746 privat 15098 MB
+01:48:17 belegt 5528 privat 16764 MB
+01:48:55 belegt 7031 privat 20384 MB
+01:49:08 belegt 4941 privat 18426 MB
+01:49:40 belegt 5915 privat 21074 MB
+01:49:47 belegt 5855 privat 21106 MB
+01:50:01 belegt 5131 privat 19404 MB
+01:50:08 belegt 4768 privat 19010 MB
+01:50:14 belegt 4999 privat 19251 MB
+01:50:21 belegt 4950 privat 19169 MB
+01:50:28 belegt 4321 privat 18629 MB
+01:50:35 belegt 4427 privat 18720 MB
+01:50:42 belegt 4473 privat 18671 MB
+01:50:49 belegt 4516 privat 18755 MB
+01:50:56 belegt 4605 privat 18791 MB
+01:51:04 belegt 4676 privat 19125 MB
+01:51:12 belegt 4565 privat 19157 MB
+01:51:21 belegt 4473 privat 19184 MB
+01:51:30 belegt 5023 privat 19429 MB
+01:51:43 belegt 6157 privat 19985 MB
+01:51:50 belegt 7644 privat 21420 MB
+01:51:58 belegt 7662 privat 21459 MB
+01:52:08 belegt 6099 privat 19871 MB
+01:52:15 belegt 6084 privat 19861 MB
+01:52:21 belegt 6106 privat 19930 MB
+01:52:27 belegt 6125 privat 19923 MB
+01:52:34 belegt 6100 privat 19922 MB
+01:52:40 belegt 5890 privat 19879 MB
+01:52:48 belegt 5790 privat 19732 MB
+01:52:56 belegt 5595 privat 19668 MB
+01:53:02 belegt 5695 privat 19686 MB
+01:53:09 belegt 5618 privat 19666 MB
+01:53:16 belegt 5647 privat 19694 MB
+01:53:22 belegt 5635 privat 19697 MB
+01:53:29 belegt 5503 privat 19675 MB
+01:53:35 belegt 5482 privat 19681 MB
+01:53:44 belegt 5424 privat 19653 MB
+01:53:52 belegt 5355 privat 19677 MB
+01:53:58 belegt 5376 privat 19731 MB
+01:54:04 belegt 5378 privat 19712 MB
+01:54:11 belegt 5312 privat 19712 MB
+01:54:18 belegt 5179 privat 19688 MB
+01:54:25 belegt 5156 privat 19689 MB
+01:54:32 belegt 5098 privat 19688 MB
+01:54:39 belegt 5091 privat 19711 MB
+01:54:47 belegt 4957 privat 19624 MB
+01:54:54 belegt 4985 privat 19697 MB
+01:55:01 belegt 5047 privat 19714 MB
+01:55:08 belegt 4948 privat 19677 MB
+01:55:15 belegt 4692 privat 19692 MB
+01:55:21 belegt 4467 privat 19692 MB
+01:55:28 belegt 4214 privat 19691 MB
+01:55:35 belegt 3948 privat 19669 MB
+01:55:41 belegt 3875 privat 19670 MB
+01:55:48 belegt 3761 privat 19674 MB
+01:55:56 belegt 3562 privat 19585 MB
+01:56:03 belegt 3581 privat 19689 MB
+01:56:10 belegt 3576 privat 19698 MB
+01:56:17 belegt 3508 privat 19698 MB
+01:56:24 belegt 3295 privat 19698 MB
+01:56:31 belegt 3116 privat 19698 MB
+01:56:38 belegt 2961 privat 19702 MB
+01:56:44 belegt 2840 privat 19640 MB
+01:56:51 belegt 2839 privat 19654 MB
+01:56:57 belegt 2839 privat 19652 MB
+01:57:04 belegt 2813 privat 19650 MB
+01:57:12 belegt 2695 privat 19566 MB
+01:57:19 belegt 2827 privat 19733 MB
+01:57:25 belegt 2822 privat 19688 MB
+01:57:32 belegt 2841 privat 19707 MB
+01:57:39 belegt 2838 privat 19708 MB
+01:57:46 belegt 2823 privat 19708 MB
+01:57:53 belegt 2731 privat 19685 MB
+01:57:59 belegt 2613 privat 19685 MB
+01:58:06 belegt 2536 privat 19688 MB
+01:58:14 belegt 2417 privat 19610 MB
+01:58:21 belegt 2432 privat 19714 MB
+01:58:28 belegt 2461 privat 19711 MB
+01:58:35 belegt 2457 privat 19711 MB
+01:58:41 belegt 2428 privat 19711 MB
+01:58:48 belegt 2393 privat 19692 MB
+01:58:54 belegt 2374 privat 19692 MB
+01:59:00 belegt 2370 privat 19694 MB
+01:59:08 belegt 2257 privat 19665 MB
+01:59:15 belegt 2132 privat 19660 MB
+01:59:22 belegt 2240 privat 19712 MB
+01:59:28 belegt 2286 privat 19760 MB
+01:59:35 belegt 2220 privat 19712 MB
+01:59:41 belegt 2207 privat 19712 MB
+01:59:48 belegt 2138 privat 19693 MB
+01:59:54 belegt 2013 privat 19694 MB
+02:00:01 belegt 1897 privat 19695 MB
+02:00:09 belegt 1784 privat 19662 MB
+02:00:15 belegt 1716 privat 19660 MB
+02:00:22 belegt 1784 privat 19712 MB
+02:00:28 belegt 1776 privat 19710 MB
+02:00:35 belegt 1757 privat 19710 MB
+02:00:41 belegt 1688 privat 19710 MB
+02:00:48 belegt 1660 privat 19691 MB
+02:00:54 belegt 1648 privat 19693 MB
+02:01:02 belegt 1647 privat 19691 MB
+02:01:10 belegt 1812 privat 19660 MB
+02:01:17 belegt 1969 privat 19717 MB
+02:01:24 belegt 1937 privat 19652 MB
+02:01:30 belegt 1968 privat 19686 MB
+02:01:37 belegt 1917 privat 19685 MB
+02:01:44 belegt 1902 privat 19684 MB
+02:01:50 belegt 1898 privat 19685 MB
+02:01:57 belegt 1901 privat 19688 MB
+02:02:04 belegt 1896 privat 19686 MB
+02:02:10 belegt 1867 privat 19660 MB
+02:02:17 belegt 1923 privat 19694 MB
+02:02:24 belegt 1896 privat 19667 MB
+02:02:30 belegt 1925 privat 19699 MB
+02:02:37 belegt 1919 privat 19699 MB
+02:02:44 belegt 1905 privat 19704 MB
+02:02:51 belegt 1882 privat 19681 MB
+02:02:58 belegt 1881 privat 19681 MB
+02:03:05 belegt 1882 privat 19680 MB
+02:03:13 belegt 1812 privat 19656 MB
+02:03:19 belegt 1919 privat 19722 MB
+02:03:26 belegt 1874 privat 19675 MB
+02:03:33 belegt 1882 privat 19687 MB
+02:03:39 belegt 1874 privat 19686 MB
+02:03:46 belegt 1872 privat 19688 MB
+02:03:52 belegt 1867 privat 19688 MB
+02:03:58 belegt 1860 privat 19690 MB
+02:04:06 belegt 1869 privat 19693 MB
+02:04:14 belegt 1792 privat 19603 MB
+02:04:22 belegt 1928 privat 17298 MB
+02:04:27 belegt 0 privat 0 MB
+02:04:27 speicher_u: Endcode 0, 999 s, Speicher höchstens 8.9 GB, Ausnahmen 0, OK 18
+02:04:27 NEXUS Start:   2.59 s  +  2595 ms  bis zur Kartenwahl und Klick
+02:04:27 NEXUS Start:  10.18 s  +  7589 ms  Szene aufgestellt
+02:04:27 NEXUS Start:  11.48 s  +  1292 ms  Bausteine
+02:04:27 NEXUS Start:  11.48 s  +     9 ms  Reich laden
+02:04:27 NEXUS Start:  11.82 s  +   333 ms  Adern
+02:04:27 NEXUS Start:  13.36 s  +  1542 ms  Sammeln, Dörfer vorbereiten
+02:04:27 NEXUS Start:  15.19 s  +  1831 ms  übrige Awake und Start davor
+02:04:27 NEXUS Start:  15.38 s  +   190 ms  Spielfigur
+02:04:27 NEXUS Start:  15.42 s  +    36 ms  Höhlen
+02:04:27 NEXUS Start:  15.76 s  +   343 ms  Orte
+02:04:27 NEXUS Start:  15.76 s  +     0 ms  Dörfer eintragen
+02:04:27 NEXUS Start:  15.76 s  +     1 ms  Brut
+02:04:27 NEXUS Start:  15.78 s  +    18 ms  Wilddrachen
+02:04:27 NEXUS Start:  16.20 s  +   418 ms  Wesen
+02:04:27 NEXUS Start:  16.20 s  +     1 ms  Dörfer umziehen
+02:04:27 NEXUS Start:  16.22 s  +    17 ms  Bestiarium, Aufgaben
+02:04:27 NEXUS Start:  16.23 s  +    12 ms  Leben
+02:04:27 NEXUS Start:  16.23 s  +     1 ms  Aufträge
+02:04:27 NEXUS Start:  16.30 s  +    73 ms  Händler
+02:04:27 NEXUS Start:  16.31 s  +     5 ms  Dörfer
+02:04:27 NEXUS Start:  16.31 s  +     3 ms  Horizont
+02:04:27 NEXUS Start:  16.33 s  +    17 ms    Ozean: Orte planen
+02:04:27 NEXUS Start:  16.49 s  +   161 ms    Ozean: Wellen und Ufer
+02:04:27 NEXUS Start:  16.49 s  +     7 ms    Ozean: Wasserstoff
+02:04:27 NEXUS Start:  16.54 s  +    41 ms    Ozean: Wassernetz
+02:04:27 NEXUS Start:  16.54 s  +     2 ms    Ozean: von unten
+02:04:27 NEXUS Start:  16.56 s  +    19 ms    Ozean: ferner Grund
+02:04:27 NEXUS Start:  16.60 s  +    46 ms    Ozean: Texturen
+02:04:27 NEXUS Start:  16.62 s  +    21 ms    Ozean: Schwebe, Blasen, Klang
+02:04:27 NEXUS Start:  16.79 s  +   171 ms    Ozean: Flora
+02:04:27 NEXUS Start:  16.85 s  +    52 ms    Ozean: Tiere
+02:04:27 NEXUS Start:  17.07 s  +   223 ms    Ozean: Orte bauen
+02:04:27 NEXUS Start:  17.07 s  +     1 ms  Ozean
+02:04:27 NEXUS Start:  20.05 s  +  2983 ms  Flüsse
+02:04:27 NEXUS Start:  20.15 s  +    99 ms  Lava
+02:04:27 NEXUS Start:  20.15 s  +     2 ms  Wesen ans Ufer
+02:04:27 NEXUS Start:  20.16 s  +     2 ms  Musik, Geschehen
+02:04:27 NEXUS Start:  20.25 s  +    90 ms  vor dem Wald
+02:04:27 NEXUS Start:  20.34 s  +    99 ms    Wald: einordnen
+02:04:27 NEXUS Start:  20.52 s  +   174 ms    Wald: Höhen
+02:04:27 NEXUS Start:  20.52 s  +     0 ms  Wald, 315738 Stück
+02:04:27 NEXUS Start:  20.57 s  +    55 ms  Karte da, seit dem Klick 18.0 s
+02:04:27 NEXUS Start:  41.50 s  Bild stand 20926 ms
+02:04:27 NEXUS Start:  41.88 s  + 21309 ms  erstes Bild und Roden
+02:04:27 NEXUS Start:  41.96 s  +    82 ms  Spielstand
+02:04:27 NEXUS Start:  82.16 s  Bild stand 40666 ms
+02:04:27 NEXUS Start: erste Minute 3 Bilder
+02:04:27 Renderer: Microsoft Basic Render Driver (ID=0x8c)
+02:04:27 NEXUS Spieltest: ENDE 18 gut, 0 Fehler, Bild 1287, 989 s
